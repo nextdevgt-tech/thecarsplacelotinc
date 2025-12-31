@@ -1,0 +1,34 @@
+{
+  "invoice_data": {
+    "number": "INV2512-0033",
+    "date": "DECEMBER 12 2025",
+    "customer": {
+      "name": "IDIANA ROCIO MARROQUIN MATEO DE RAMIREZ",
+      "nit": "56790589",
+      "address": "ALDEA EL CEDRO MORALES IZABAL, GUATEMALA."
+    }
+  },
+  "car_data": {
+    "id": "4",
+    "title": "2016 JEEP WRANGLER",
+    "status": "SOLD",
+    "model": "2016",
+    "vin": "1C4BJWEG6GL155157",
+    "price": "$7,000.00",
+    "images": [
+      "/cars/4/1.JPG",
+      "/cars/4/2.JPG",
+      "/cars/4/3.JPG",
+      "/cars/4/4.JPG",
+      "/cars/4/5.JPG",
+      "/cars/4/6.JPG",
+      "/cars/4/7.JPG",
+      "/cars/4/8.JPG"
+    ]
+  },
+  "financials": {
+    "sub_total": 7000.00,
+    "total": 7000.00,
+    "terms": "SOLD AS IS, NO WARRANTY"
+  }
+}

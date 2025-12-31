@@ -1,0 +1,30 @@
+{
+  "invoice_data": {
+    "number": "INV2512-0032",
+    "date": "DECEMBER 23 2025",
+    "customer": {
+      "name": "IDIANA ROCIO MARROQUIN MATEO DE RAMIREZ",
+      "nit": "56790589",
+      "address": "ALDEA EL CEDRO MORALES IZABAL, GUATEMALA."
+    }
+  },
+  "car_data": {
+    "id": "2",
+    "title": "2023 KTM MCY",
+    "status": "SOLD",
+    "model": "2023",
+    "vin": "MD2JPJ408PC224412",
+    "price": "$1,800.00",
+    "images": [
+      "/cars/2/1.JPG",
+      "/cars/2/2.JPG",
+      "/cars/2/3.JPG",
+      "/cars/2/4.JPG"
+    ]
+  },
+  "financials": {
+    "sub_total": 1800.00,
+    "total": 1800.00,
+    "terms": "SOLD AS IS, NO WARRANTY"
+  }
+}

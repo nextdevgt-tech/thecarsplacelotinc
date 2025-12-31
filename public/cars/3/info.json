@@ -1,0 +1,33 @@
+{
+  "invoice_data": {
+    "number": "INV2512-0033",
+    "date": "DECEMBER 12 2025",
+    "customer": {
+      "name": "IDIANA ROCIO MARROQUIN MATEO DE RAMIREZ",
+      "nit": "56790589",
+      "address": "ALDEA EL CEDRO MORALES IZABAL, GUATEMALA."
+    }
+  },
+  "car_data": {
+    "id": "3",
+    "title": "2007 MITSUBISHI FUSO DUMP",
+    "status": "SOLD",
+    "model": "2007",
+    "vin": "JL6BEE1S07K003297",
+    "price": "$4,100.00",
+    "images": [
+      "/cars/3/1.JPG",
+      "/cars/3/2.JPG",
+      "/cars/3/3.JPG",
+      "/cars/3/4.JPG",
+      "/cars/3/5.JPG",
+      "/cars/3/6.JPG",
+      "/cars/3/7.JPG"
+    ]
+  },
+  "financials": {
+    "sub_total": 4100.00,
+    "total": 4100.00,
+    "terms": "SOLD AS IS, NO WARRANTY"
+  }
+}
